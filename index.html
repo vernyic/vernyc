@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vernyi.C</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Навигация -->
+  <header>
+    <h1>Vernyi.C</h1>
+    <nav>
+      <a href="#" onclick="showPage('home')">Главная</a>
+      <a href="#" onclick="showPage('catalog')">Дроп</a>
+    </nav>
+  </header>
+
+  <!-- Фон — меняй путь на свою фотографию -->
+  <div id="background"></div>
+
+  <main>
+    <!-- Главная страница -->
+    <section id="home" class="page">
+      <h2>Добро пожаловать в Vernyi.C</h2>
+      <p>Эксклюзивный streetwear дроп</p>
+    </section>
+
+    <!-- Дроп / Каталог -->
+   <section id="catalog" class="page" style="display:none;">
+  <div class="product">
+    <!-- Контейнер для двух фото -->
+    <div class="product-image">
+      <img id="front-img" src="https://i.ibb.co/YSwMpMr/IMG-20251201-040525.jpg" alt="Футболка спереди Vernyi.C">
+      <img id="back-img" src="https://i.ibb.co/XZsy8Dcf/IMG-20251201-040538.jpg" alt="Футболка сзади Vernyi.C">
+    </div>
+    <h3>Футболка Vernyi.C</h3>
+    <p>Цена: 5000₸</p>
+    <button onclick="buy('Футболка Vernyi.C')">Купить</button>
+    <button onclick="toggleImage()">Показать/Скрыть зад</button>
+  </div>
+</section>
+  </main>
+
+  <footer>
+    <p>VernyC &copy; 2025 | Streetwear Drop telegram:https://t.me/vernycc</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
